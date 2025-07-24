@@ -1,227 +1,246 @@
-<!-- Dynamic Header with Enhanced Typography -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=40&pause=1000&color=F7D747&center=true&vCenter=true&random=false&width=500&height=70&lines=Hi+there+%F0%9F%91%8B;I'm+Shamika+Harshamal.;Welcome+to+My+Profile" alt="Typing SVG" />
-</h1>
+# Hi there! 👋 I'm **Shamika Harshamal**
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=A+Simple+JavaScript+WhatsApp+Bot+Developer;In+Sri+Lanka;Always+Learning+New+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Software+Engineer;Tech+Enthusiast;Problem+Solver" alt="Typing SVG" />
 </div>
 
-<!-- Animated Wave Header with Improved Colors -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,9,12,16,20&height=180&section=header&animation=twinkling&fontAlignY=35"/>
+---
 
-<!-- Enhanced Stats Card with Custom Colors -->
-<div align="center">
-  <img src="https://github-stats-alpha.vercel.app/api?username=chathurahansaka1&cc=0D1117&tc=F0DB4F&ic=F75C7E&bc=0D1117" alt="Enhanced Stats Card">
-</div>
-<!-- Profile Image with Improved Border Animation -->
-<div align="center">
-  <a href="https://t.me/aboutchathura">
-    <img src="https://telegra.ph/file/9196046d07cabf51fe00c.jpg" width="280px" height="280px" style="border-radius:50%; border: 5px solid #F7D747; box-shadow: 0 0 25px #F75C7E; transition: all 0.3s ease; object-fit: cover;" />
-  </a>
-</div>
+## 🚀 **About Me**
 
-<h2 align="center">
-  <a href="https://t.me/aboutchathura">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=30&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=500&height=70&lines=SHAMIKA+HARSHAMAL" alt="Typing SVG" />
-  </a>
-</h2>
+<img align="right" alt="Coding" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-<!-- Enhanced Social Media Icons with Animation -->
-<div align="center">
-  <a href="https://t.me/aboutchathura">
-    <img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/335_Telegram_logo-256.png" width="50px" height="50px" style="margin: 10px; filter: drop-shadow(0 0 10px #2CA5E0); transition: transform 0.3s ease;">
-  </a>
-  <a href="https://github.com/chathurahansaka1">
-    <img src="https://telegra.ph/file/986aa4de44af2256205e5.png" width="50px" height="50px" style="margin: 10px; filter: drop-shadow(0 0 10px #333); transition: transform 0.3s ease;">
-  </a>
-  <a href="https://www.instagram.com/notfound" target="_blank">
-    <img src="https://cdn2.iconfinder.com/data/icons/social-icons-33/128/Instagram-256.png" height="50" width="50" style="margin: 10px; filter: drop-shadow(0 0 10px #E1306C); transition: transform 0.3s ease;">
-  </a>
-  <a href="https://twitter.com/Deshadeeth" target="_blank">
-    <img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Twitter_colored_svg-256.png" height="50" width="50" style="margin: 10px; filter: drop-shadow(0 0 10px #1DA1F2); transition: transform 0.3s ease;">
-  </a>
-</div>
+```typescript
+const shamika = {
+    name: "Shamika Harshamal",
+    role: "Software Developer",
+    location: "Sri Lanka 🇱🇰",
+    languages: ["JavaScript", "Python", "Java", "TypeScript"],
+    frameworks: ["React", "Node.js", "Express", "Django"],
+    databases: ["MongoDB", "MySQL", "PostgreSQL"],
+    tools: ["Git", "Docker", "AWS", "VS Code"],
+    passion: "Creating innovative solutions",
+    currentFocus: "Full Stack Development & Open Source"
+};
+```
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=F7D747&center=true&vCenter=true&random=false&width=500&height=70&lines=Developer+from+Sri+Lanka+🇱🇰;Still+learning+and+growing" alt="Typing SVG" />
-</h2>
+---
 
-<!-- Improved Tech Animation -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/49580304/110318584-81067880-7fc2-11eb-8391-152d308e7f2b.gif" alt="Tech Animation" width="90%" />
-</div>
+## 🛠️ **Tech Stack & Tools**
 
 <div align="center">
-  <img src="https://media.giphy.com/media/IP7sarl7C5lSFCw9rG/giphy.gif" width="120px" height="120px">
-  <p style="font-size: 1.2rem; font-weight: 600;"><b>⚡ Tech Enthusiast & Lifelong Learner ⚡</b></p>
+  
+### **Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+### **Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### **Backend**
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+
+### **Databases**
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### **Cloud & Tools**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
 </div>
 
-<!-- Enhanced 3D Contribution Snake -->
+---
+
+## 📊 **GitHub Statistics**
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" width="95%" />
-</div>
-
-<!-- Colorful Rainbow Divider -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-</div>
-
-<h2>About Me <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"></h2>
-
-<!-- Improved Two-Column Layout -->
-<div style="display: flex; align-items: center; gap: 20px;">
-  <div style="flex: 1;">
-    <ul style="list-style-type: none; padding-left: 0;">
-      <li>🔭 I'm currently working on <a href="https://github.com/ShamikaLK/">team chathuwa</a> & <a href="https://github.com/Teamunic">Teamunic</a></li>
-      <li>🌱 I'm currently learning Python and Pyrogram (Telegram MTProto API Client Library)</li>
-      <li>👯 I'm looking to collaborate on <a href="https://t.me/aboutchathura">Telegram</a> 🤝</li>
-      <li>🤔 I'm looking for help with advanced bot development techniques</li>
-      <li>💬 Ask me about Python, Telegram bots, or anything tech-related</li>
-      <li>⚡️ Fun-Fact: I'm still a student passionate about coding</li>
-      <li>📫 How to reach me: <a href="mailto:chathurahansaka4@gmail.com">chathurahansaka4@gmail.com</a></li>
-    </ul>
-  </div>
-  <div style="flex: 1; text-align: center;">
-    <img width="85%" alt="Developer Animation" src="https://camo.githubusercontent.com/fa22a95c9000d4e4914bc5de9fb94adde07fc0123f0f91ed0f2c3b7bd0240fcb/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f6461667470756e6b746f6361742d74686f6d61732e676966" />
-  </div>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shamikaHarshamal&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamikaHarshamal&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="100%" alt="Github" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shamikaHarshamal&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
-<!-- Enhanced Skills Section with Animations -->
-<h2>Skills & Technologies <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"></h2>
-
-<!-- Improved Skill Bars with Better Visuals -->
 <div align="center">
-  <table style="width: 85%; margin: 0 auto; border-collapse: separate; border-spacing: 0 12px;">
-    <tr>
-      <td style="width: 20%; padding: 12px; text-align: right; font-weight: bold; font-size: 1.1rem;">Python</td>
-      <td style="width: 80%; padding: 12px;">
-        <div style="background: linear-gradient(90deg, #4B8BBE 90%, transparent 90%); height: 28px; border-radius: 15px; box-shadow: 0 0 15px #4B8BBE; transition: all 0.3s ease;">
-          <div style="text-align: center; color: white; line-height: 28px; font-weight: 600;">90%</div>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td style="width: 20%; padding: 12px; text-align: right; font-weight: bold; font-size: 1.1rem;">Pyrogram</td>
-      <td style="width: 80%; padding: 12px;">
-        <div style="background: linear-gradient(90deg, #E74C3C 85%, transparent 85%); height: 28px; border-radius: 15px; box-shadow: 0 0 15px #E74C3C; transition: all 0.3s ease;">
-          <div style="text-align: center; color: white; line-height: 28px; font-weight: 600;">85%</div>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td style="width: 20%; padding: 12px; text-align: right; font-weight: bold; font-size: 1.1rem;">HTML & CSS</td>
-      <td style="width: 80%; padding: 12px;">
-        <div style="background: linear-gradient(90deg, #F39C12 75%, transparent 75%); height: 28px; border-radius: 15px; box-shadow: 0 0 15px #F39C12; transition: all 0.3s ease;">
-          <div style="text-align: center; color: white; line-height: 28px; font-weight: 600;">75%</div>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td style="width: 20%; padding: 12px; text-align: right; font-weight: bold; font-size: 1.1rem;">JavaScript</td>
-      <td style="width: 80%; padding: 12px;">
-        <div style="background: linear-gradient(90deg, #F1C40F 65%, transparent 65%); height: 28px; border-radius: 15px; box-shadow: 0 0 15px #F1C40F; transition: all 0.3s ease;">
-          <div style="text-align: center; color: white; line-height: 28px; font-weight: 600;">65%</div>
-        </div>
-      </td>
-    </tr>
-  </table>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shamikaHarshamal&theme=tokyo-night&bg_color=1a1b27&color=be90f2&line=638fda&point=35aea1&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
-<!-- Enhanced Technology Badges with Animation -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" style="margin:8px; filter: drop-shadow(0 0 6px rgba(55, 118, 171, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" style="margin:8px; filter: drop-shadow(0 0 6px rgba(227, 79, 38, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" style="margin:8px; filter: drop-shadow(0 0 6px rgba(21, 114, 182, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" style="margin:8px; filter: drop-shadow(0 0 6px rgba(247, 223, 30, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku" style="margin:8px; filter: drop-shadow(0 0 6px rgba(67, 0, 152, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="margin:8px; filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.7)); transition: transform 0.3s ease;" />
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="margin:8px; filter: drop-shadow(0 0 6px rgba(44, 165, 224, 0.7)); transition: transform 0.3s ease;" />
-</p>
+---
 
-<!-- Enhanced Divider -->
+## 🎯 **Featured Projects**
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
+
+### 🚀 **Project Showcase**
+
+<table>
+<tr>
+<td width="50%">
+
+#### 🌟 **SHAMIKA-MD**
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ShamikaLK&repo=WIZARD-MD&theme=tokyonight)](https://github.com/ShamikaLK/WIZARD-MD)
+
+**Tech Stack:** React, Node.js, MongoDB, Stripe
+- 🛒 Full-featured online store
+- 💳 Secure payment integration
+- 📱 Responsive design
+- 🔒 User authentication & authorization
+
+</td>
+<td width="50%">
+
+#### 🤖 **SHAMIKA-MD--DATABASE**
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ShamikaLK&repo=SHAMIKA-MD--DATABASE&theme=tokyonight)](https://github.com/ShamikaLK/SHAMIKA-MD--DATABASE)
+
+**Tech Stack:** Next.js, OpenAI API, TypeScript
+- 💬 Real-time chat interface
+- 🧠 AI-powered responses
+- 🎨 Modern UI/UX design
+- ⚡ Fast and efficient
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 📊 **YouTube Downloader**
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ShamikaLK&repo=yt-downloader&theme=tokyonight)](https://github.com/ShamikaLK/yt-downloader)
+
+**Tech Stack:** Vue.js, D3.js, Python, FastAPI
+- 📈 Interactive charts and graphs
+- 🔄 Real-time data updates
+- 📊 Multiple visualization types
+- 🎯 Business intelligence features
+
+</td>
+<td width="50%">
+
+#### 🌐 **Portfolio Website**
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ShamikaLK&repo=portfolio-website&theme=tokyonight)](https://github.com/shamikaHarshamal/portfolio-website)
+
+**Tech Stack:** React, Three.js, GSAP
+- ✨ 3D animations and effects
+- 🎨 Creative design
+- 📱 Fully responsive
+- ⚡ Optimized performance
+
+</td>
+</tr>
+</table>
+
 </div>
 
-<h2>Stats & Achievements 📊</h2>
+---
 
-<!-- Improved 3D Trophy Display -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShamikaLK&theme=radical&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" style="filter: drop-shadow(0 0 12px rgba(247, 215, 71, 0.5)); width: 98%;" />
-</p>
+## 🏆 **Achievements & Certifications**
 
-<!-- Enhanced Stats Cards with Animation -->
-<div align="center" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px;">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=ShamikaLK&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=F0DB4F&icon_color=F75C7E&text_color=FFFFFF" style="filter: drop-shadow(0 0 12px rgba(240, 219, 79, 0.5));" />
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShamikaLK&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=F0DB4F&text_color=FFFFFF" style="filter: drop-shadow(0 0 12px rgba(240, 219, 79, 0.5));" />
-</div>
-
-<!-- Enhanced 3D Contribution Calendar Button -->
-<div align="center" style="margin: 25px 0;">
-  <a href="https://skyline.github.com/ShamikaLK/2024">
-    <img src="https://img.shields.io/badge/View%20My%203D%20Contribution%20Calendar-skyline.github.com-blue?style=for-the-badge&logo=github" alt="3D Contribution Calendar" style="filter: drop-shadow(0 0 12px rgba(30, 144, 255, 0.7)); transition: all 0.3s ease;" />
-  </a>
-</div>
-
-<!-- Enhanced Streak Stats -->
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShamikaLK&theme=radical&hide_border=true&background=0D1117&stroke=F0DB4F&fire=F75C7E&currStreakNum=FFFFFF&sideNums=F0DB4F&currStreakLabel=F75C7E&sideLabels=F0DB4F&dates=FFFFFF" alt="GitHub Streak Stats" style="filter: drop-shadow(0 0 15px rgba(247, 92, 126, 0.7)); width: 98%;" />
-</p>
-
-<h2>Github Activity <img src="https://media.giphy.com/media/3o7aD2X9HxhzNlJXg4/giphy.gif" width="50"></h2>
-
-<!-- Enhanced Activity Stats -->
 <div align="center">
-  <a href="https://github.com/ShamikaLK">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShamikaLK&theme=react-dark&bg_color=0D1117&hide_border=true&area=true&color=F75C7E&line=F0DB4F&point=FFFFFF" width="95%" alt="Activity Graph">
-  </a>
+  
+[![trophy](https://github-profile-trophy.vercel.app/?username=ShamikaLK&theme=onedark&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
 </div>
 
-<!-- Enhanced Contribution Calendar -->
-<h2>Contribution Heatmap 🔥</h2>
+---
+
+## 🎨 **Skills & Expertise**
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chathurahansaka1&theme=dark&hide_border=true&background=0D1117&stroke=2C2C2C&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E" alt="Contribution Streak" width="80%">
+
+```mermaid
+mindmap
+  root((Shamika))
+    Frontend
+      React/Next.js
+      Vue.js
+      TypeScript
+      Responsive Design
+    Backend
+      Node.js
+      Python/Django
+      RESTful APIs
+      Microservices
+    Database
+      MongoDB
+      PostgreSQL
+      Redis
+      Database Design
+    DevOps
+      Docker
+      AWS
+      CI/CD
+      Git/GitHub
+    Other
+      Problem Solving
+      Team Leadership
+      Agile/Scrum
+      Code Review
+```
+
 </div>
 
-<!-- Enhanced Tools Section -->
-<h2>Development Tools 🛠️</h2>
-<div align="center" style="margin: 20px 0;">
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VSCode">
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku">
-  <br>
-  <img src="https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white" alt="PyCharm">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman">
-</div>
+---
 
-<!-- Enhanced Support Section -->
-<h2>Support & Community 🤝</h2>
+## 📈 **Current Focus**
+
 <div align="center">
-  <a href="https://www.buymeacoffee.com/chathurahansaka" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" width="210">
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=chathurahansaka1&label=Profile+Views&color=F75C7E&style=flat" alt="Profile Views">
+  
+  🔭 **Currently working on:** Advanced full-stack applications with modern frameworks
+  
+  🌱 **Learning:** Cloud architecture, DevOps practices, and AI/ML integration
+  
+  👯 **Looking to collaborate on:** Open source projects and innovative web applications
+  
+  💬 **Ask me about:** JavaScript, React, Node.js, Python, or any web development topic
+  
+  ⚡ **Fun fact:** I love solving complex problems and turning ideas into reality!
+
 </div>
 
-<!-- Enhanced Footer -->
-<div align="center" style="margin-top: 30px;">
-  <img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" width="100%">
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,9,12,16,20&height=180&section=footer&animation=twinkling">
-</div>
+---
 
-<!-- Final Visitor Counter -->
+## 🤝 **Let's Connect**
+
 <div align="center">
-  <img src="https://profile-counter.glitch.me/chathurahansaka1/count.svg" alt="Visitor Counter" style="margin-top: -50px;">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shamika-harshamal)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/shamika_dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamika.harshamal@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://shamika-harshamal.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shamika_harshamal)
+
 </div>
 
-<!-- Animated Goodbye Message -->
+---
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Keep+coding+%F0%9F%92%BB;Stay+awesome+%E2%98%BA%EF%B8%8F" alt="Goodbye Message">
+  
+  ### 💡 **"Code is like humor. When you have to explain it, it's bad."** – Cory House
+  
+  <img src="https://komarev.com/ghpvc/?username=shamikaHarshamal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  
+  ⭐ **If you like my work, please consider giving a star to my repositories!** ⭐
+  
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=fadeIn" />
 </div>
