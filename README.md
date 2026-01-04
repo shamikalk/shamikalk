@@ -15,8 +15,9 @@
 - 🔄 I am updating my current knowledge about Arduino.
 
 ---
-
-<h2 align="left">🛠 Tools & Technologies I Use</h2>
+<div align="left">
+  <h2><img scr="https://em-content.zobj.net/source/telegram/386/rocket_1f680.webp" alt="tool image"></img> Tools & Technologies I Use</h2>
+</div>
 
 ###
 
