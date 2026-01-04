@@ -24,3 +24,12 @@
 ###
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,heroku,replit,vercel,mysql,mongodb,supabase,vscode,sublime,windows)
+
+<div align="left">
+  <h2>
+    <img src="https://em-content.zobj.net/source/telegram/386/handshake_1f91d.webp" alt="tool image" width="30">
+    Connect with Me
+  </h2>
+</div>
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
