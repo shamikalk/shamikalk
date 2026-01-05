@@ -4,12 +4,14 @@
 
 <br>
 
-<p align="left">I am Shamika Harshamal currently a student studying web development, bot development, and technology. I am passionate about learning new things and doing creative projects.</p>
+<p align="left">I am Shamika Harshamal. I have already studied web development, bot development, APIs and technology. I am very interested in learning new things and doing creative projects. In the future, I will</p>
 
 ###
 
 - 🎓 Currently learning and exploring the world of programming.
 - 💡 Passionate about Web Development and Bot Development.
+- ✍️ I am learning to become a full stack developer.
+- 🤖 I have knowledge about WhatsApp and Telegram bots.
 - 🌱 Always looking for ways to improve my coding skills.
 - 🔄 I am updating my current knowledge about Arduino.
 
