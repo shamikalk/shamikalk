@@ -25,7 +25,7 @@
 
 ###
 
-![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,heroku,replit,vercel,mysql,mongodb,supabase,vscode,sublime,windows)
+![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,github,heroku,replit,vercel,mysql,mongodb,supabase,vscode,sublime,windows)
 
 <div align="left">
   <h2>
