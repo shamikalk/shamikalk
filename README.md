@@ -26,14 +26,3 @@
 ###
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,github,heroku,replit,vercel,mysql,mongodb,supabase,vscode,sublime,windows)
-
-<div align="left">
-  <h2>
-    <img src="https://em-content.zobj.net/source/telegram/386/handshake_1f91d.webp" alt="tool image" width="30">
-    Connect with Me
-  </h2>
-  <a href="https://thejan.dev" target="_blank"><img src="https://cdn.iconscout.com/icon/premium/png-256-thumb/website-icon-svg-download-png-9467741.png" alt="Website" width="45"/></a>
-  <a href="mailto:thejan64go@gmail.com" target="_blank"><img src="https://cdn.iconscout.com/icon/free/png-256/free-gmail-icon-svg-download-png-12706379.png" alt="Email" width="45"/></a>
-  <a href="https://t.me/thejan_go" target="_blank"><img src="https://cdn.iconscout.com/icon/free/png-256/free-telegram-logo-icon-svg-download-png-8461548.png" alt="Telegram" width="45"/></a>
-  <a href="https://github.com/thejan64go" target="_blank"><img src="https://cdn.iconscout.com/icon/free/png-256/free-github-logo-icon-svg-download-png-8630395.png" alt="GitHub" width="50"/></a>
-</div>
