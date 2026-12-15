@@ -14,7 +14,6 @@
 - ✍️ I am learning until the end of my developer journey.
 - 🤖 I have knowledge about WhatsApp and Telegram bots.
 - 🌱 Always looking for ways to improve my coding skills.
-- 🔄 I am updating my current knowledge about Arduino.
 
 <div align="left">
   <h2>
