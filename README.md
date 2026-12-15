@@ -31,7 +31,7 @@
 
 ###
 
-![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,github,heroku,replit,vercel,mysql,mongodb,supabase,vscode,sublime,windows)
+![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,github,heroku,replit,cloudflare,vercel,mysql,mongodb,supabase,firebase,postman,vscode,sublime,windows)
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=545454&height=100&section=footer" width="100%"/>
