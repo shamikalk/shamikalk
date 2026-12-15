@@ -16,10 +16,10 @@
 
 - 🎓 Currently learning and exploring the world of programming.
 - 💡 Passionate about Web Development and Bot Development.
-- ✍️ Committed to lifelong learning throughout my developer journey.
+- ✍️ Always learning and growing.
 - 🤖 Experienced in developing WhatsApp and Telegram bots.
 - 🌱 Always looking for ways to improve my coding skills.
-- 🔄 Continuously expanding and updating my programming knowledge.
+- 🔄 Constantly improving my coding skills.
 - 🚀 Excited to build innovative projects and explore new technologies.
 
 <div align="left">
