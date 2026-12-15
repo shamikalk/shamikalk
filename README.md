@@ -5,6 +5,7 @@
 <br>
 
 <p align="left">I am Shamika Harshamal. I have already studied web development, bot development, APIs and technology. I am very interested in learning new things and doing creative projects. In the future, I will</p>
+<img align="right" src="./dp.jpg" width="240" alt="Astro Illustration"/>
 
 ###
 
@@ -15,7 +16,6 @@
 - 🌱 Always looking for ways to improve my coding skills.
 - 🔄 I am updating my current knowledge about Arduino.
 
----
 <div align="left">
   <h2>
     <img src="https://em-content.zobj.net/source/telegram/386/rocket_1f680.webp" alt="tool image" width="30">
