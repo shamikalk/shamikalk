@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=I%27m+Shamika&textBg=false&fontSize=90&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=210&descAlign=87&descAlignY=87" />
+  <img src="./banner.png" />
 </div>
 
 <div align="left">
