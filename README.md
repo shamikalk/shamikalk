@@ -10,7 +10,7 @@
 </div>
 
 <p align="left">Hi, I'm Shamika Harshamal! 👋 I'm a passionate developer with a background in Web Development, Bot Development, APIs, and various technologies. I'm always excited to learn new things, explore emerging technologies, and work on creative projects.</p>
-<img align="right" src="./astro.png" width="300" alt="Astro Illustration"/>
+<img align="right" src="./astro.png" width="280" alt="Astro Illustration"/>
 
 ###
 
