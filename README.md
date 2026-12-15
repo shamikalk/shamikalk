@@ -33,6 +33,10 @@
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,npm,python,html,css,arduino,git,gitlab,github,heroku,replit,cloudflare,vercel,mysql,mongodb,supabase,firebase,postman,vscode,sublime,windows)
 
+<p align="center">
+  <img src="https://yourinsights.vercel.app/api/insight?username=shamikalk&theme=github_dark&graph=true&languages=false&streak=false&stats=false&header=false&summary=false&profile=false&border=false" width="1280" alt="shamikalk's GitHub Insights" />
+</p>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=545454&height=100&section=footer" width="100%"/>
 </div>
