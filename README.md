@@ -9,17 +9,18 @@
   </h2>
 </div>
 
-<p align="left">I am Shamika Harshamal. I have already studied web development, bot development, APIs and technology. I am very interested in learning new things and doing creative projects. In the future, I will</p>
-<img align="right" src="./astro.png" width="270" alt="Astro Illustration"/>
+<p align="left">Hi, I'm Shamika Harshamal! 👋 I'm a passionate developer with a background in Web Development, Bot Development, APIs, and various technologies. I'm always excited to learn new things, explore emerging technologies, and work on creative projects.</p>
+<img align="right" src="./astro.png" width="300" alt="Astro Illustration"/>
 
 ###
 
 - 🎓 Currently learning and exploring the world of programming.
 - 💡 Passionate about Web Development and Bot Development.
-- ✍️ I am learning until the end of my developer journey.
-- 🤖 I have knowledge about WhatsApp and Telegram bots.
+- ✍️ Committed to lifelong learning throughout my developer journey.
+- 🤖 Experienced in developing WhatsApp and Telegram bots.
 - 🌱 Always looking for ways to improve my coding skills.
-- 🔄 I am improving my coding knowledge.
+- 🔄 Continuously expanding and updating my programming knowledge.
+- 🚀 Excited to build innovative projects and explore new technologies.
 
 <div align="left">
   <h2>
